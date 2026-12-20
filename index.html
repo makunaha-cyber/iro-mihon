@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="色のコードを打つと色が見える。色を選ぶとコードがわかる。">
+  <meta name="theme-color" content="#00bbdd">
+  <title>色みほん</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>色みほん</h1>
+
+  <!-- 色を表示する大きな四角。真ん中にコードを出す -->
+  <div id="swatch"><span id="label">#00bbdd</span></div>
+
+  <!-- ① コードを打つ → 色が出る（逆引き） -->
+  <label for="code">色のコードを打つ</label>
+  <input id="code" type="text" value="#00bbdd" placeholder="#0bd や red" autocomplete="off" autocapitalize="off" spellcheck="false">
+  <p id="message">#00bbdd はこの色です</p>
+
+  <!-- ② 色を選ぶ → コードが出る（カラーピッカー） -->
+  <label for="picker">色を選ぶ</label>
+  <input id="picker" type="color" value="#00bbdd">
+
+  <footer>個人の学習用に作ったアプリです</footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+body {
+  font-family: sans-serif;
+  max-width: 600px;
+  margin: auto;
+  padding: 1rem;
+  background-color: #fff;
+  color: #333;
+}
+h1 {
+  font-size: 1.5rem;
+  margin: 0 0 1rem;
+}
+#swatch {
+  height: 40vh;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 1rem;
+  background-color: #00bbdd;
+  transition: background-color .2s;
+}
+#label {
+  font-size: 2rem;
+  font-weight: bold;
+}
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+#code {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 2rem;
+  padding: .5rem;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+#message {
+  font-size: 1.2rem;
+  min-height: 1.5em;
+}
+#message.error {
+  color: #e33;
+}
+#picker {
+  width: 100%;
+  height: 4rem;
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+footer {
+  margin-top: 2rem;
+  font-size: .8rem;
+  color: #999;
+  text-align: center;
+}

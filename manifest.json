@@ -1,0 +1,14 @@
+{
+  "name": "色みほん",
+  "short_name": "色みほん",
+  "description": "色のコードを打つと色が見える。色を選ぶとコードがわかる。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#00bbdd",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
